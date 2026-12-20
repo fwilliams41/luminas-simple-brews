@@ -1,0 +1,33 @@
+{
+  "name": "Acquiring Dewdrops",
+  "icon": "luminassimplebrews:water_dewdrop",
+  "category": "luminassimplebrews:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Before brewing any of the potions, you must acquire some $(dew)Water Dewdrops$().$(br2)Just as the sun rises, the meadow is glowing with morning dew. If you break $(thing)grass$(), $(thing)ferns$() or $(thing)flowers$() at dawn, a dewdrop may drop! Not every plant holds one, so keep looking ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Water Dewdrop",
+      "item": "luminassimplebrews:water_dewdrop",
+      "text": "$(dew)Water Dewdrops$() are used for crafting $(item)Faerie Flasks$() and the $(item)Nature's Bloom Orb$() and $(item)Dust Keeper's Orb$() that are needed for the magical potions."
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Faerie Flask",
+      "output": "luminassimplebrews:faerie_flask",
+      "i1": "minecraft:air",
+      "i2": "minecraft:air",
+      "i3": "minecraft:air",
+      "i4": "luminassimplebrews:water_dewdrop",
+      "i5": "minecraft:glass_bottle",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "A $(dew)Water Dewdrop$() combined with a $(item)Glass Bottle$() makes a $(item)Faerie Flask$(), the magical properties of the water dewdrop are the only thing gentle enough to hold the sacred $(dew)Moonlit Dew$()."
+    }
+  ]
+}

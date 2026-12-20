@@ -1,0 +1,22 @@
+{
+  "name": "How Faerie Brews Work",
+  "icon": "minecraft:brewing_stand",
+  "category": "luminassimplebrews:potions",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Brewing begins in the brewing stand and every faerie potion comes in three strengths:$(br)$(li)$(l)$(thing)Normal$(): basic form of all potions.$(br)$(li)$(l)$(thing)Faint$(): lasts twice as long as normal.$(br)$(li)$(l)$(thing)Radiant$(): the strongest brew of them all, lasting longer and granting extra magical effects."
+    },
+    {
+      "type": "luminassimplebrews:titled_text",
+      "title": "At A Glance",
+      "text": "$(l)$(thing)Lilybell Tonic$(): offers Regeneration and Wilting Cure.$(br2)$(thing)Normal$(): Regeneration I for 1 minute, and cures poison.$(br2)$(thing)Faint$(): Regeneration I for 2 minutes, and cures poison, weakness and hunger.$(br2)$(thing)Radiant$(): Regeneration II for 4 minutes, cures all of the above plus wither, and grants $(item)Wilting Ward$() for 30 seconds."
+    },
+    {
+      "type": "luminassimplebrews:titled_text",
+      "title": "At A Glance",
+      "text": "$(l)$(item)Faerie Dust$(): grants the adventurer $(item)Faerie Flight$(). Simply double-tap jump to fly just as the faeries do!$(br2)$(thing)Normal$(): flight for 2 minutes.$(br2)$(thing)Faint$(): flight for 4 minutes.$(br2)$(thing)Radiant$(): flight for 8 minutes.$(br2)When the faerie flight wears off, you drift down gently with Slow Falling ~"
+    }
+  ]
+}

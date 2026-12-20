@@ -1,0 +1,29 @@
+{
+  "name": "Dust Keeper's Orb",
+  "icon": "luminassimplebrews:dust_keeper_orb",
+  "category": "luminassimplebrews:ingredients",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Dust Keeper's Orb",
+      "item": "luminassimplebrews:dust_keeper_orb",
+      "text": "The $(item)Dust Keeper's Orb$() is the careful combination of the soft whispers from cherry blossoms and the gentle gliding of their petals. Created to grant faeries all across the realm the ability to fly and aid them on their adventures."
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Crafting the Orb",
+      "output": "luminassimplebrews:dust_keeper_orb",
+      "i1": "minecraft:air",
+      "i2": "minecraft:lily_of_the_valley",
+      "i3": "minecraft:air",
+      "i4": "minecraft:pink_petals",
+      "i5": "luminassimplebrews:water_dewdrop",
+      "i6": "minecraft:oak_leaves,minecraft:birch_leaves,minecraft:cherry_leaves,minecraft:azalea_leaves,minecraft:spruce_leaves",
+      "i7": "minecraft:air",
+      "i8": "minecraft:oak_sapling,minecraft:birch_sapling,minecraft:cherry_sapling,minecraft:spruce_sapling,minecraft:jungle_sapling",
+      "i9": "minecraft:air",
+      "text": "To craft a $(item)Dust Keeper's Orb$(), place a lily of the valley on top of a $(dew)Water Dewdrop$(), then arrange pink petals from the cherry blossom biome, any leaves, and a sapling around the other sides, in any order ~"
+    }
+  ]
+}

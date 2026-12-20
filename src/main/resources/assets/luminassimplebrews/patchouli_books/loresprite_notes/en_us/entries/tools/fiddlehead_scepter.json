@@ -1,0 +1,29 @@
+{
+  "name": "Fiddlehead Scepter",
+  "icon": "luminassimplebrews:fiddlehead_scepter",
+  "category": "luminassimplebrews:tools",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Fiddlehead Scepter",
+      "item": "luminassimplebrews:fiddlehead_scepter",
+      "text": "The $(item)Fiddlehead Scepter$() was one of the first gifts the faeries left me when I awoke in $(thing)Meadowmist$(). I did not think much of it until I accidentally knocked some oak logs down for firewood, and a little ember-coloured material plopped out of the bark ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Crafting",
+      "output": "luminassimplebrews:fiddlehead_scepter",
+      "i1": "minecraft:pink_wool",
+      "i2": "minecraft:air",
+      "i3": "minecraft:stick",
+      "i4": "minecraft:air",
+      "i5": "minecraft:stick",
+      "i6": "minecraft:stick",
+      "i7": "minecraft:stick",
+      "i8": "minecraft:air",
+      "i9": "minecraft:pink_wool",
+      "text": "To craft a $(item)Fiddlehead Scepter$() of your own, simply gather some wool from sheep using shears, soak the wool in simple pink dye, and combine that with a couple of sticks ~"
+    }
+  ]
+}

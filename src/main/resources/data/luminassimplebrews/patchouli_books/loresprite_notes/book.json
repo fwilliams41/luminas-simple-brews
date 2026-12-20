@@ -1,0 +1,17 @@
+{
+  "name": "Rose's Brewing Notes",
+  "landing_text": "These few pages are what I remember from my potion brewing classes at LilyVale Academy. The faeries of this realm accept offerings on special nights when the moon is full or new...$(br2)$(o)— Rose, Lumina Loresprite: Initiate$()",
+  "subtitle": "A Simple Guide To Simple Brewing",
+  "model": "luminassimplebrews:loresprite_notes",
+  "book_texture": "patchouli:textures/gui/book_green.png",
+  "show_progress": false,
+  "use_resource_pack": true,
+  "i18n": false,
+  "version": 1,
+  "header_color": "B0476A",
+  "creative_tab": "luminassimplebrews:brews_tab",
+  "macros": {
+    "$(dew)": "$(#3A86D0)",
+    "$(gold)": "$(#C8901E)"
+  }
+}

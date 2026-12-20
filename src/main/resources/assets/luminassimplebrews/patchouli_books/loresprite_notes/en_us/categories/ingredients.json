@@ -1,0 +1,6 @@
+{
+  "name": "Ingredients",
+  "description": "The special ingredients used in faerie brewing, and how to make each one.",
+  "icon": "luminassimplebrews:textures/gui/ingredients.png",
+  "sortnum": 2
+}

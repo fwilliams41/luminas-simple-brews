@@ -1,0 +1,24 @@
+{
+  "name": "Faerie Bottle Variants",
+  "icon": "luminassimplebrews:faerie_flask",
+  "category": "luminassimplebrews:getting_started",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When you finish a faerie brew, be sure to keep the $(item)empty bottle$().$(br2)Pop any empty faerie bottle into a $(item)Furnace$() and watch as it melts back into a fresh $(item)Faerie Flask$(), ready for the next $(dew)moonlit night$()."
+    },
+    {
+      "type": "luminassimplebrews:furnace_cycle",
+      "title": "Reduce, Reuse, Recycle!",
+      "input": "luminassimplebrews:empty_faerie_bottle,luminassimplebrews:empty_tall_faerie_bottle,luminassimplebrews:empty_wide_faerie_bottle,luminassimplebrews:empty_faerie_vial,luminassimplebrews:empty_moonlit_dew_bottle",
+      "output": "luminassimplebrews:faerie_flask",
+      "text": "Any shape of an empty faerie bottle works, even the tall, wide, and vial ones."
+    },
+    {
+      "type": "luminassimplebrews:titled_text",
+      "title": "Splash & Lingering",
+      "text": "Faerie brews can be shared with faeries and friends!$(br)$(li)Brew any faerie potion with $(gold)Glow Berries$() to make it a $(l)Splash$() potion.$(br)$(li)Brew a Splash potion with $(gold)Amber$() to make it a $(l)Lingering$() potion!$(br2)Works on any strength: Normal, Faint or Radiant!"
+    }
+  ]
+}

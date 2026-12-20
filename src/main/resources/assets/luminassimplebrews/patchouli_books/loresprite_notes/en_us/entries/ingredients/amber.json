@@ -1,0 +1,20 @@
+{
+  "name": "Amber",
+  "icon": "luminassimplebrews:amber",
+  "category": "luminassimplebrews:ingredients",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Amber",
+      "item": "luminassimplebrews:amber",
+      "text": "$(gold)Amber$() is tree resin that has hardened over time, holding everything inside it perfectly still.$(br2)In faerie brewing, it does the same for a potion: brew a $(l)Splash$() potion with $(gold)Amber$() and it becomes a $(l)Lingering$() potion, leaving a magical cloud trail behind ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Collecting Amber",
+      "item": "luminassimplebrews:fiddlehead_scepter",
+      "text": "To collect $(gold)Amber$(), you must first craft the $(item)Fiddlehead Scepter$(), your trusty tool crafted by the faes to carefully extract $(gold)Amber$() from trees!$(br2)Simply strip any log to draw out its resin ~"
+    }
+  ]
+}

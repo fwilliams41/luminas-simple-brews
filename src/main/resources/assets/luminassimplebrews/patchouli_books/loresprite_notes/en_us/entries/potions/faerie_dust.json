@@ -1,0 +1,112 @@
+{
+  "name": "Faerie Dust",
+  "icon": "luminassimplebrews:faerie_dust_potion{Potion:\"luminassimplebrews:faerie_dust\"}",
+  "category": "luminassimplebrews:potions",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A faeries' most precious gift: $(item)Faerie Flight$()!$(br)$(li)Double-tap jump to take off with fluttering wings and a trail of gold sparkles.$(br)$(li)You will fly just as the faeries do!$(br)$(li)When you decide to come back down, you glide gently with no fall damage ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Getting Started",
+      "output": "luminassimplebrews:dust_keeper_orb",
+      "i1": "minecraft:air",
+      "i2": "minecraft:lily_of_the_valley",
+      "i3": "minecraft:air",
+      "i4": "minecraft:pink_petals",
+      "i5": "luminassimplebrews:water_dewdrop",
+      "i6": "minecraft:oak_leaves,minecraft:birch_leaves,minecraft:cherry_leaves,minecraft:azalea_leaves,minecraft:spruce_leaves",
+      "i7": "minecraft:air",
+      "i8": "minecraft:oak_sapling,minecraft:birch_sapling,minecraft:cherry_sapling,minecraft:spruce_sapling,minecraft:jungle_sapling",
+      "i9": "minecraft:air",
+      "text": "To brew $(item)Faerie Dust$(), you must first craft a $(item)Dust Keeper's Orb$(): a lily of the valley on top of a $(dew)Water Dewdrop$(), with pink petals, any leaves from a tree and any sapling around the other sides ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Mortar & Pestle",
+      "output": "luminassimplebrews:mortar_and_pestle",
+      "i1": "minecraft:air",
+      "i2": "minecraft:air",
+      "i3": "minecraft:air",
+      "i4": "minecraft:bowl",
+      "i5": "minecraft:stick",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "You will also need a mortar and pestle. This never wears out, and stays in the crafting grid each time you need to use it!"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Faerie Dust Powder",
+      "output": "luminassimplebrews:faerie_dust_powder",
+      "i1": "minecraft:air",
+      "i2": "minecraft:air",
+      "i3": "minecraft:air",
+      "i4": "luminassimplebrews:mortar_and_pestle",
+      "i5": "luminassimplebrews:dust_keeper_orb",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "Grind a $(item)Dust Keeper's Orb$() with your $(item)Mortar & Pestle$() into shimmering $(item)Faerie Dust Powder$(), ready for a stronger brew!"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Rainbow Petal",
+      "output": "luminassimplebrews:rainbow_petal",
+      "i1": "minecraft:dandelion",
+      "i2": "minecraft:poppy",
+      "i3": "minecraft:blue_orchid",
+      "i4": "minecraft:allium",
+      "i5": "minecraft:azure_bluet",
+      "i6": "minecraft:red_tulip",
+      "i7": "minecraft:oxeye_daisy",
+      "i8": "minecraft:cornflower",
+      "i9": "minecraft:lily_of_the_valley",
+      "text": "The $(thing)Radiant$() brew uses the same $(thing)Rainbow Petal$() as the Lilybell Tonic. Fill every slot with flowers, each a $(o)$(thing)different kind$()$()."
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Faerie Dust",
+      "ingredient": "luminassimplebrews:dust_keeper_orb",
+      "input": "luminassimplebrews:moonlit_dew_potion{Potion:\"luminassimplebrews:moonlit_dew\"}",
+      "output": "luminassimplebrews:faerie_dust_potion{Potion:\"luminassimplebrews:faerie_dust\"}",
+      "text": "To acquire $(item)Faerie Dust$(), you need to brew some $(dew)Moonlit Dew$() with a $(item)Dust Keeper's Orb$() for faerie flight that lasts for 2 minutes ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Faint Faerie Dust",
+      "ingredient": "luminassimplebrews:faerie_dust_powder",
+      "input": "luminassimplebrews:faerie_dust_potion{Potion:\"luminassimplebrews:faerie_dust\"}",
+      "output": "luminassimplebrews:faint_faerie_dust_potion{Potion:\"luminassimplebrews:faint_faerie_dust\"}",
+      "text": "To acquire $(item)Faint Faerie Dust$(), you need to brew a $(item)Normal Faerie Dust$() with $(item)Faerie Dust Powder$(), for faerie flight that lasts for 4 minutes ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Radiant Faerie Dust",
+      "ingredient": "luminassimplebrews:rainbow_petal",
+      "input": "luminassimplebrews:faint_faerie_dust_potion{Potion:\"luminassimplebrews:faint_faerie_dust\"}",
+      "output": "luminassimplebrews:radiant_faerie_dust_potion{Potion:\"luminassimplebrews:radiant_faerie_dust\"}",
+      "text": "To acquire $(item)Radiant Faerie Dust$(), you need to brew a $(item)Rainbow Petal$() with $(item)Faint Faerie Dust$() for faerie flight that lasts for 8 minutes ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Splash Faerie Dust",
+      "ingredient": "luminassimplebrews:frozen_dewdrop",
+      "input": "luminassimplebrews:faerie_dust_potion{Potion:\"luminassimplebrews:faerie_dust\"}",
+      "output": "luminassimplebrews:faerie_dust_splash{Potion:\"luminassimplebrews:faerie_dust\"}",
+      "text": "Brew any $(item)Faerie Dust$() potion with a $(gold)Frozen Dewdrop$() to make it a $(l)Splash$() potion you can throw. Works on Normal, Faint and Radiant potion variants! ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Lingering Faerie Dust",
+      "ingredient": "luminassimplebrews:amber",
+      "input": "luminassimplebrews:faerie_dust_splash{Potion:\"luminassimplebrews:faerie_dust\"}",
+      "output": "luminassimplebrews:faerie_dust_lingering{Potion:\"luminassimplebrews:faerie_dust\"}",
+      "text": "Brew a $(item)Splash Faerie Dust$() with $(gold)Amber$() to make it a $(l)Lingering$() potion that leaves a magical cloud behind ~"
+    }
+  ]
+}

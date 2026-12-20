@@ -1,0 +1,7 @@
+{
+  "parent": "luminassimplebrews:item/vial",
+  "textures": {
+    "layer0": "luminassimplebrews:item/empty",
+    "layer1": "luminassimplebrews:item/faint_lilybell_tonic_lingering"
+  }
+}

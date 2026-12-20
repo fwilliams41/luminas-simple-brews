@@ -1,0 +1,27 @@
+{
+  "name": "Gold Powder",
+  "icon": "luminassimplebrews:gold_powder",
+  "category": "luminassimplebrews:ingredients",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(gold)Gold Powder$() is a valuable resource attained by grinding a gold ingot down into its finer form. It can be used to start your brewing journey, so be sure to keep some gold ingots handy!$(br2)$(gold)Gold Powder$() can be used in place of $(item)Blaze Powder$() to fuel your brewing stand ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Crafting Gold Powder",
+      "output": "luminassimplebrews:gold_powder",
+      "i1": "luminassimplebrews:mortar_and_pestle",
+      "i2": "minecraft:gold_ingot",
+      "i3": "minecraft:air",
+      "i4": "minecraft:air",
+      "i5": "minecraft:air",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "Grind down 1 $(gold)Gold Ingot$() in a mortar and pestle to turn it into $(gold)Gold Powder$()! You receive 9 $(gold)Gold Powders$() from 1 $(gold)Gold Ingot$() ~"
+    }
+  ]
+}

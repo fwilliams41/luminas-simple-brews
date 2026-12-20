@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A B",
+    " BB",
+    "B A"
+  ],
+  "key": {
+    "A": { "item": "minecraft:pink_wool" },
+    "B": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "luminassimplebrews:fiddlehead_scepter",
+    "count": 1
+  }
+}

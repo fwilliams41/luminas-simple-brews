@@ -1,0 +1,122 @@
+{
+  "name": "Lilybell Tonic",
+  "icon": "luminassimplebrews:lilybell_tonic_potion{Potion:\"luminassimplebrews:lilybell_tonic\"}",
+  "category": "luminassimplebrews:potions",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This was the first potion I created at LilyVale Academy, it has saved me on many occasions.$(br2)This $(thing)Lilybell Tonic$() heals and cleanses negative ailments you might encounter, whether you drink it, splash it on the ground, or let it linger."
+    },
+    {
+      "type": "luminassimplebrews:wilting_cure_page",
+      "title": "Wilting Cure",
+      "text": "The Lily of The Valley bestows upon thee $(thing)Wilting Cure$(). The moment this tonic is consumed, nasty ailments are cleansed and expelled in a burst of magical petals.$(br)$(l)$(thing)Normal$(): cures simple poisons.$(br)$(l)$(thing)Faint$(): cures poisons, weakness, and satiates hunger.$(br)$(l)$(thing)Radiant$(): also cures wither and grants $(thing)Wilting Ward$() ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Getting Started",
+      "output": "luminassimplebrews:natures_bloom_orb",
+      "i1": "minecraft:air",
+      "i2": "minecraft:lily_of_the_valley",
+      "i3": "minecraft:air",
+      "i4": "minecraft:oak_sapling,minecraft:birch_sapling,minecraft:cherry_sapling,minecraft:spruce_sapling,minecraft:jungle_sapling",
+      "i5": "luminassimplebrews:water_dewdrop",
+      "i6": "minecraft:wheat_seeds,minecraft:beetroot_seeds,minecraft:melon_seeds,minecraft:pumpkin_seeds",
+      "i7": "minecraft:air",
+      "i8": "minecraft:oak_leaves,minecraft:birch_leaves,minecraft:cherry_leaves,minecraft:azalea_leaves,minecraft:spruce_leaves",
+      "i9": "minecraft:air",
+      "text": "To brew a Lilybell Tonic, you must first craft a $(thing)Nature's Bloom Orb$() with the items below:$(li)$(item)1 lily of the valley$()$(li)$(item)any sapling$()$(li)$(item)any seeds$()$(li)$(item)any leaves from a tree$()"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Mortar & Pestle",
+      "output": "luminassimplebrews:mortar_and_pestle",
+      "i1": "minecraft:air",
+      "i2": "minecraft:air",
+      "i3": "minecraft:air",
+      "i4": "minecraft:bowl",
+      "i5": "minecraft:stick",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "You will also need a mortar and pestle. This never wears out, and stays in the crafting grid each time you need to use it!"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Bloom Dust",
+      "output": "luminassimplebrews:bloom_dust",
+      "i1": "minecraft:air",
+      "i2": "minecraft:air",
+      "i3": "minecraft:air",
+      "i4": "luminassimplebrews:mortar_and_pestle",
+      "i5": "luminassimplebrews:natures_bloom_orb",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "Gently grind a $(thing)Nature's Bloom Orb$() down into soft green $(item)Bloom Dust$(). The magical properties of the $(thing)Nature's Bloom Orb$() are more potent now and can be used for a stronger potion brew!"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Rainbow Petal",
+      "output": "luminassimplebrews:rainbow_petal",
+      "i1": "minecraft:dandelion",
+      "i2": "minecraft:poppy",
+      "i3": "minecraft:blue_orchid",
+      "i4": "minecraft:allium",
+      "i5": "minecraft:azure_bluet",
+      "i6": "minecraft:red_tulip",
+      "i7": "minecraft:oxeye_daisy",
+      "i8": "minecraft:cornflower",
+      "i9": "minecraft:lily_of_the_valley",
+      "text": "The last item you will need is a $(thing)Rainbow Petal$(). This magical petal brews $(l)THE$() strongest potions due to its intense, magical properties. Fill every slot in the crafting table with flowers, each a $(o)$(thing)different kind$()$()."
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Lilybell Tonic",
+      "ingredient": "luminassimplebrews:natures_bloom_orb",
+      "input": "luminassimplebrews:moonlit_dew_potion{Potion:\"luminassimplebrews:moonlit_dew\"}",
+      "output": "luminassimplebrews:lilybell_tonic_potion{Potion:\"luminassimplebrews:lilybell_tonic\"}",
+      "text": "To acquire a normal $(thing)Lilybell Tonic$(), you need to brew some $(dew)Moonlit Dew$() with a $(thing)Nature's Bloom Orb$() for regeneration that lasts for 1 minute ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Faint Lilybell Tonic",
+      "ingredient": "luminassimplebrews:bloom_dust",
+      "input": "luminassimplebrews:lilybell_tonic_potion{Potion:\"luminassimplebrews:lilybell_tonic\"}",
+      "output": "luminassimplebrews:faint_lilybell_tonic_potion{Potion:\"luminassimplebrews:faint_lilybell_tonic\"}",
+      "text": "To acquire a $(thing)Faint Lilybell Tonic$(), you need to brew a $(thing)Normal Lilybell Tonic$() with $(item)Bloom Dust$(), to cleanse you and grant regeneration that lasts for 2 minutes ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Radiant Lilybell Tonic",
+      "ingredient": "luminassimplebrews:rainbow_petal",
+      "input": "luminassimplebrews:faint_lilybell_tonic_potion{Potion:\"luminassimplebrews:faint_lilybell_tonic\"}",
+      "output": "luminassimplebrews:radiant_lilybell_tonic_potion{Potion:\"luminassimplebrews:radiant_lilybell_tonic\"}",
+      "text": "To acquire a $(thing)Radiant Lilybell Tonic$(), you need to brew a $(item)Rainbow Petal$() with a $(thing)Faint Lilybell Tonic$() to cleanse even wither and grant Regeneration II that lasts for 4 minutes ~"
+    },
+    {
+      "type": "luminassimplebrews:wilting_ward_page",
+      "title": "Wilting Ward",
+      "text": "A gift only the $(thing)Radiant Lilybell Tonic$() can bestow. After its $(thing)Wilting Cure$() washes away every ailment, a $(thing)Wilting Ward$() settles over you for $(l)30 seconds$().$(br2)While it lasts, Poison, Hunger, Weakness and Wither cannot take hold of you ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Splash Lilybell Tonic",
+      "ingredient": "luminassimplebrews:frozen_dewdrop",
+      "input": "luminassimplebrews:lilybell_tonic_potion{Potion:\"luminassimplebrews:lilybell_tonic\"}",
+      "output": "luminassimplebrews:lilybell_tonic_splash{Potion:\"luminassimplebrews:lilybell_tonic\"}",
+      "text": "Brew any Lilybell Tonic with a $(gold)Frozen Dewdrop$() to make it a $(l)Splash$() potion you can throw. Works on Normal, Faint and Radiant potion variants! ~"
+    },
+    {
+      "type": "luminassimplebrews:brewing",
+      "title": "Lingering Lilybell Tonic",
+      "ingredient": "luminassimplebrews:amber",
+      "input": "luminassimplebrews:lilybell_tonic_splash{Potion:\"luminassimplebrews:lilybell_tonic\"}",
+      "output": "luminassimplebrews:lilybell_tonic_lingering{Potion:\"luminassimplebrews:lilybell_tonic\"}",
+      "text": "Brew a Splash Lilybell Tonic with $(gold)Amber$() to make it a $(l)Lingering$() potion that leaves a magical cloud behind ~"
+    }
+  ]
+}

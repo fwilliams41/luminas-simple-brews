@@ -1,0 +1,29 @@
+{
+  "name": "Bloom Dust",
+  "icon": "luminassimplebrews:bloom_dust",
+  "category": "luminassimplebrews:ingredients",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Bloom Dust",
+      "item": "luminassimplebrews:bloom_dust",
+      "text": "$(item)Bloom Dust$() is the finer, more potent form of a $(item)Nature's Bloom Orb$(). While out in the meadows, I saw little green creatures with flowers atop their heads stomping down on what looked to be a green puddle! After further inspection and collecting data samples, I found it was the finer elements of a $(item)Nature's Bloom Orb$(), but this time it dried in the sun, and all that was left was dust!"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Crafting Bloom Dust",
+      "output": "luminassimplebrews:bloom_dust",
+      "i1": "luminassimplebrews:mortar_and_pestle",
+      "i2": "luminassimplebrews:natures_bloom_orb",
+      "i3": "minecraft:air",
+      "i4": "minecraft:air",
+      "i5": "minecraft:air",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "To craft $(item)Bloom Dust$(), you must simply grind a $(item)Nature's Bloom Orb$() using a $(item)Mortar & Pestle$()! This mortar and pestle really comes in handy ~"
+    }
+  ]
+}

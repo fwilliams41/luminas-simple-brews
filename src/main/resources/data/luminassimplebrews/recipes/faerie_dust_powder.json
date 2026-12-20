@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "luminassimplebrews:mortar_and_pestle" },
+    { "item": "luminassimplebrews:dust_keeper_orb" }
+  ],
+  "result": {
+    "item": "luminassimplebrews:faerie_dust_powder",
+    "count": 1
+  }
+}

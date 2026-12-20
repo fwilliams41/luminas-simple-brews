@@ -1,0 +1,84 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": -1,
+      "y": 0
+    },
+    {
+      "type": "patchouli:separator",
+      "x": 0,
+      "y": 12
+    },
+    {
+      "type": "patchouli:image",
+      "image": "patchouli:textures/gui/crafting.png",
+      "x": 10,
+      "y": 24,
+      "u": 11,
+      "v": 71,
+      "width": 24,
+      "height": 24,
+      "texture_width": 128,
+      "texture_height": 256
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input",
+      "x": 14,
+      "y": 28
+    },
+    {
+      "type": "patchouli:image",
+      "image": "luminassimplebrews:textures/gui/arrow_right.png",
+      "x": 36,
+      "y": 32,
+      "width": 9,
+      "height": 9,
+      "texture_width": 9,
+      "texture_height": 9
+    },
+    {
+      "type": "patchouli:item",
+      "item": "minecraft:furnace",
+      "x": 51,
+      "y": 28
+    },
+    {
+      "type": "patchouli:image",
+      "image": "luminassimplebrews:textures/gui/arrow_right.png",
+      "x": 71,
+      "y": 32,
+      "width": 9,
+      "height": 9,
+      "texture_width": 9,
+      "texture_height": 9
+    },
+    {
+      "type": "patchouli:image",
+      "image": "patchouli:textures/gui/crafting.png",
+      "x": 83,
+      "y": 24,
+      "u": 11,
+      "v": 71,
+      "width": 24,
+      "height": 24,
+      "texture_width": 128,
+      "texture_height": 256
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#output",
+      "x": 87,
+      "y": 28
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 0,
+      "y": 58,
+      "max_width": 116
+    }
+  ]
+}

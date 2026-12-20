@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "luminassimplebrews:mortar_and_pestle" },
+    { "item": "luminassimplebrews:natures_bloom_orb" }
+  ],
+  "result": {
+    "item": "luminassimplebrews:bloom_dust",
+    "count": 1
+  }
+}

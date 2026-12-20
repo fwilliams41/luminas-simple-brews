@@ -1,0 +1,29 @@
+{
+  "name": "The Moonlit Offering",
+  "icon": "luminassimplebrews:moonlit_dew_potion{Potion:\"luminassimplebrews:moonlit_dew\"}",
+  "category": "luminassimplebrews:getting_started",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Moonlit Dew",
+      "item": "luminassimplebrews:moonlit_dew_potion{Potion:\"luminassimplebrews:moonlit_dew\"}",
+      "text": "$(dew)Moonlit Dew$() is the blessed water the faeries have left behind from your offering. You can combine this water with other elements in the $(item)Brewing Stand$() to begin a faerie brew!"
+    },
+    {
+      "type": "luminassimplebrews:titled_list",
+      "title": "Holding Space",
+      "text": "$(li)First, dig a $(l)2x2 hole$(), one block deep, in $(thing)dirt$(), $(thing)grass$(), $(thing)moss$(), or $(thing)mud$().$(br)$(li)It must be $(l)open to the sky$(), or the faeries will not be able to harness the moon's magic.$(br)$(li)Keep it apart from any other water, like ponds or rivers.$(br)$(li)Fill this area with water by putting two buckets in opposite corners."
+    },
+    {
+      "type": "luminassimplebrews:titled_text",
+      "title": "The Faeries' Blessing",
+      "text": "Be patient and wait for a $(dew)$(l)full moon$()$() or $(dew)$(l)new moon$()$() night, and stay close to your pool. The faeries only visit when someone is nearby.$(br2)Before you know it, the pool will sparkle and twinkle. The faeries are pleased with your offering and have left behind magical water that provides the base for all Faerie potions!"
+    },
+    {
+      "type": "luminassimplebrews:titled_text",
+      "title": "Collecting the Dew",
+      "text": "You can collect up to $(l)3 bottles$() of $(dew)Moonlit Dew$() with a $(item)Faerie Flask$().$(br2)$(l)Be quick!$() When the sun meets the sky, the dew fades back into plain water. But even then, there may be a gift waiting for you ~"
+    }
+  ]
+}

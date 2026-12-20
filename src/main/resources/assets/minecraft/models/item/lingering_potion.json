@@ -1,0 +1,16 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/potion_overlay",
+    "layer1": "minecraft:item/lingering_potion"
+  },
+  "overrides": [
+    {"predicate": {"luminassimplebrews:potion_id": 1}, "model": "luminassimplebrews:item/lilybell_tonic_lingering"},
+    {"predicate": {"luminassimplebrews:potion_id": 2}, "model": "luminassimplebrews:item/faint_lilybell_tonic_lingering"},
+    {"predicate": {"luminassimplebrews:potion_id": 3}, "model": "luminassimplebrews:item/radiant_lilybell_tonic_lingering"},
+    {"predicate": {"luminassimplebrews:potion_id": 4}, "model": "luminassimplebrews:item/moonlit_dew_lingering"},
+    {"predicate": {"luminassimplebrews:potion_id": 5}, "model": "luminassimplebrews:item/faerie_dust_lingering"},
+    {"predicate": {"luminassimplebrews:potion_id": 6}, "model": "luminassimplebrews:item/faint_faerie_dust_lingering"},
+    {"predicate": {"luminassimplebrews:potion_id": 7}, "model": "luminassimplebrews:item/radiant_faerie_dust_lingering"}
+  ]
+}

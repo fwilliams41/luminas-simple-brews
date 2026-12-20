@@ -1,0 +1,6 @@
+{
+  "name": "Getting Started",
+  "description": "In order to start this brewing process, you need to collect some water dewdrops, faerie flasks and the faerie's blessing.$(br2)The following pages detail how to acquire the items you need!",
+  "icon": "luminassimplebrews:textures/gui/getting_started.png",
+  "sortnum": 0
+}

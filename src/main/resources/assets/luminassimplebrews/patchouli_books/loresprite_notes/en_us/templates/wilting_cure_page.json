@@ -1,0 +1,40 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": -1,
+      "y": 0
+    },
+    {
+      "type": "patchouli:separator",
+      "x": 0,
+      "y": 12
+    },
+    {
+      "type": "patchouli:image",
+      "image": "patchouli:textures/gui/crafting.png",
+      "x": 46,
+      "y": 18,
+      "u": 11,
+      "v": 71,
+      "width": 24,
+      "height": 24,
+      "texture_width": 128,
+      "texture_height": 256
+    },
+    {
+      "type": "patchouli:item",
+      "item": "minecraft:lily_of_the_valley",
+      "x": 50,
+      "y": 22
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 0,
+      "y": 48,
+      "max_width": 116
+    }
+  ]
+}

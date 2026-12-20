@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "luminassimplebrews:item/empty_wide_faerie_bottle"
+  }
+}

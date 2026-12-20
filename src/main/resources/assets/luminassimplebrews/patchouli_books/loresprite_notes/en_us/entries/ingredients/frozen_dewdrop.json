@@ -1,0 +1,29 @@
+{
+  "name": "Frozen Dewdrop",
+  "icon": "luminassimplebrews:frozen_dewdrop",
+  "category": "luminassimplebrews:ingredients",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Frozen Dewdrop",
+      "item": "luminassimplebrews:frozen_dewdrop",
+      "text": "Traces of fresh morning dew land in biomes cloaked in snow. There you will find the materials needed to craft a $(dew)Frozen Dewdrop$(). Brew any faerie potion with one to make it a $(l)Splash$() potion ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Freezing the Dew",
+      "output": "luminassimplebrews:frozen_dewdrop",
+      "i1": "luminassimplebrews:water_dewdrop",
+      "i2": "minecraft:snowball",
+      "i3": "minecraft:air",
+      "i4": "minecraft:air",
+      "i5": "minecraft:air",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "To craft a $(dew)Frozen Dewdrop$(), simply gather fresh snow into a ball and combine that with a $(dew)Water Dewdrop$() ~"
+    }
+  ]
+}

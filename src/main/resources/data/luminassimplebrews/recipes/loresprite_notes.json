@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "patchouli" }
+  ],
+  "type": "patchouli:shaped_book_recipe",
+  "pattern": [
+    " D ",
+    "ABA",
+    " D "
+  ],
+  "key": {
+    "D": { "item": "minecraft:lily_of_the_valley" },
+
+    "A": { "item": "luminassimplebrews:water_dewdrop" },
+
+    "B": { "item": "minecraft:book" }
+
+  },
+  "book": "luminassimplebrews:loresprite_notes"
+}

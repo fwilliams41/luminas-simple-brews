@@ -1,0 +1,44 @@
+{
+  "name": "Mortar & Pestle",
+  "icon": "luminassimplebrews:mortar_and_pestle",
+  "category": "luminassimplebrews:tools",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Mortar & Pestle",
+      "item": "luminassimplebrews:mortar_and_pestle",
+      "text": "This humble item has been used for centuries by alchemists, students, and hobbyists alike. We have much larger, fancier mortars and pestles at LilyVale Academy, but nothing beats the rewarding feeling of putting in some elbow grease to break down magical materials!"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Crafting",
+      "output": "luminassimplebrews:mortar_and_pestle",
+      "i1": "minecraft:bowl",
+      "i2": "minecraft:stick",
+      "i3": "minecraft:air",
+      "i4": "minecraft:air",
+      "i5": "minecraft:air",
+      "i6": "minecraft:air",
+      "i7": "minecraft:air",
+      "i8": "minecraft:air",
+      "i9": "minecraft:air",
+      "text": "To craft a $(item)Mortar & Pestle$(), simply gather a sturdy, appropriately sized stick from nature's hills and whittle a bowl deep enough to hold elements left by the faes ~"
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Upgraded Tools",
+      "output": "luminassimplebrews:stone_mortar_and_pestle",
+      "i1": "minecraft:cobblestone",
+      "i2": "minecraft:cobblestone",
+      "i3": "minecraft:cobblestone",
+      "i4": "minecraft:cobblestone",
+      "i5": "luminassimplebrews:mortar_and_pestle",
+      "i6": "minecraft:cobblestone",
+      "i7": "minecraft:cobblestone",
+      "i8": "minecraft:cobblestone",
+      "i9": "minecraft:cobblestone",
+      "text": "To craft a stone $(item)Mortar & Pestle$(), simply set your wooden $(item)Mortar & Pestle$() at the center of the grid and surround it with cobblestone. This will yield more materials and the faes may use their powers to give back your original materials ~"
+    }
+  ]
+}

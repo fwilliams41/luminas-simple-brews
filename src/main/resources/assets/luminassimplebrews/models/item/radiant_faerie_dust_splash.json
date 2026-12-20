@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "luminassimplebrews:item/empty",
+    "layer1": "luminassimplebrews:item/radiant_faerie_dust_splash"
+  }
+}

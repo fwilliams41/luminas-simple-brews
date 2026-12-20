@@ -1,0 +1,29 @@
+{
+  "name": "Nature's Bloom Orb",
+  "icon": "luminassimplebrews:natures_bloom_orb",
+  "category": "luminassimplebrews:ingredients",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "luminassimplebrews:titled_spotlight",
+      "title": "Nature's Bloom Orb",
+      "item": "luminassimplebrews:natures_bloom_orb",
+      "text": "The $(item)Nature's Bloom Orb$() holds a small piece of the forest where faeries reside inside a single $(dew)Water Dewdrop$()."
+    },
+    {
+      "type": "luminassimplebrews:titled_crafting",
+      "title": "Crafting the Orb",
+      "output": "luminassimplebrews:natures_bloom_orb",
+      "i1": "minecraft:air",
+      "i2": "minecraft:lily_of_the_valley",
+      "i3": "minecraft:air",
+      "i4": "minecraft:oak_sapling,minecraft:birch_sapling,minecraft:cherry_sapling,minecraft:spruce_sapling,minecraft:jungle_sapling",
+      "i5": "luminassimplebrews:water_dewdrop",
+      "i6": "minecraft:wheat_seeds,minecraft:beetroot_seeds,minecraft:melon_seeds,minecraft:pumpkin_seeds",
+      "i7": "minecraft:air",
+      "i8": "minecraft:oak_leaves,minecraft:birch_leaves,minecraft:cherry_leaves,minecraft:azalea_leaves,minecraft:spruce_leaves",
+      "i9": "minecraft:air",
+      "text": "To craft a $(item)Nature's Bloom Orb$(), surround a $(dew)Water Dewdrop$() with a lily of the valley, any sapling, any seeds and any leaves, in any order ~"
+    }
+  ]
+}

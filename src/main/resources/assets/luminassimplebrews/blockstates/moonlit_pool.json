@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "bottles=3": { "model": "luminassimplebrews:block/moonlit_pool" },
+    "bottles=2": { "model": "luminassimplebrews:block/moonlit_pool_two" },
+    "bottles=1": { "model": "luminassimplebrews:block/moonlit_pool_one" }
+  }
+}
