@@ -13,15 +13,13 @@
     },
     {
       "type": "patchouli:image",
-      "image": "patchouli:textures/gui/crafting.png",
+      "image": "luminassimplebrews:textures/gui/crafting_grid.png",
       "x": 7,
       "y": 18,
-      "u": 0,
-      "v": 0,
       "width": 64,
       "height": 62,
-      "texture_width": 128,
-      "texture_height": 256
+      "texture_width": 64,
+      "texture_height": 62
     },
     {
       "type": "patchouli:image",
@@ -35,15 +33,13 @@
     },
     {
       "type": "patchouli:image",
-      "image": "patchouli:textures/gui/crafting.png",
+      "image": "luminassimplebrews:textures/gui/item_slot.png",
       "x": 84,
       "y": 38,
-      "u": 11,
-      "v": 71,
       "width": 24,
       "height": 24,
-      "texture_width": 128,
-      "texture_height": 256
+      "texture_width": 24,
+      "texture_height": 24
     },
     {
       "type": "patchouli:item",

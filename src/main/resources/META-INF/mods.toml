@@ -30,8 +30,7 @@ displayName="${mod_name}" #mandatory
 # A file name (in the root of the mod JAR) containing a logo for display
 logoFile="logo.png"
 # A text field displayed in the mod UI
-credits="Code and art by motherose. The Wilting Ward icon based on Pixeltier's Ultimate Fantasy RPG Icons (pixeltier.itch.io/ultimate-fantasy-rpg-icons). Ingredient icons from Pixeltier's Alchemy & Oddities (pixeltier.itch.io/pixeltiers-alchemy-rpg-icon-pack). Thank you, Pixeltier! Book cover from Items Book RPG Item Vol. 4 by Turtle Pixels (mcmodels.net/products/14363/items-book-rpg-item-vol4). Potion bottles and other item textures from Mechant Cactus (mechantcactus.itch.io)." #optional
-# A text field displayed in the mod UI
+credits="Code and art by motherose. Item textures from Mechant Cactus (mechantcactus.itch.io). Some icons from Pixeltier (pixeltier.itch.io). Book cover from Turtle Pixels (mcmodels.net/products/14363/items-book-rpg-item-vol4)."
 authors="${mod_authors}" #optional
 # Display Test controls the display for your mod in the server connection screen
 # MATCH_VERSION means that your mod will cause a red X if the versions on client and server differ. This is the default behaviour and should be what you choose if you have server and client elements to your mod.
@@ -49,8 +48,7 @@ authors="${mod_authors}" #optional
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''${mod_description}
-
-Credits: Code Motherose. The Wilting Ward icon by Pixeltier's Ultimate Fantasy RPG Icons (pixeltier.itch.io/ultimate-fantasy-rpg-icons). Ingredient icons from Pixeltier's Alchemy & Oddities (pixeltier.itch.io/pixeltiers-alchemy-rpg-icon-pack). Thank you, Pixeltier! Book cover from Items Book RPG Item Vol. 4 by Turtle Pixels (mcmodels.net/products/14363/items-book-rpg-item-vol4). Potion bottles and other item textures from Mechant Cactus (mechantcactus.itch.io).'''
+Credits: Code and art by motherose. Item textures from Mechant Cactus (mechantcactus.itch.io). Some icons from Pixeltier (pixeltier.itch.io). Book cover from Turtle Pixels (mcmodels.net/products/14363/items-book-rpg-item-vol4).'''
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
 [[dependencies.${mod_id}]] #optional
     # the modid of the dependency

@@ -1,7 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    { "item": "luminassimplebrews:mortar_and_pestle" },
+    { "tag": "luminassimplebrews:mortars" },
     { "item": "minecraft:gold_ingot" }
   ],
   "result": {

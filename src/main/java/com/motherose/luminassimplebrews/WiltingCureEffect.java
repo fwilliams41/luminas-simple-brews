@@ -55,28 +55,4 @@ public class WiltingCureEffect extends MobEffect {
                 entity.getX(), entity.getY() + 1.0, entity.getZ(),
                 20, 0.5, 0.6, 0.5, 0);
     }
-
-    // the effect's icon is a real Lily of the Valley, drawn straight from the game's own item
-    @Override
-    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
-        consumer.accept(new IClientMobEffectExtensions() {
-            private final ItemStack lily = new ItemStack(Items.LILY_OF_THE_VALLEY);
-
-            // in the inventory's effect list (x, y is the 18x18 icon spot; items are 16x16)
-            @Override
-            public boolean renderInventoryIcon(MobEffectInstance instance, EffectRenderingInventoryScreen<?> screen,
-                                               GuiGraphics graphics, int x, int y, int blitOffset) {
-                graphics.renderItem(lily, x + 1, y + 1);
-                return true;
-            }
-
-            // in the top-right corner of the screen (x, y is the corner of the effect's box)
-            @Override
-            public boolean renderGuiIcon(MobEffectInstance instance, Gui gui, GuiGraphics graphics,
-                                         int x, int y, float z, float alpha) {
-                graphics.renderItem(lily, x + 4, y + 4);
-                return true;
-            }
-        });
-    }
 }

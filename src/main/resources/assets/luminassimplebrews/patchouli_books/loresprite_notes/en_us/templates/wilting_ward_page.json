@@ -13,15 +13,13 @@
     },
     {
       "type": "patchouli:image",
-      "image": "patchouli:textures/gui/crafting.png",
+      "image": "luminassimplebrews:textures/gui/item_slot.png",
       "x": 46,
       "y": 18,
-      "u": 11,
-      "v": 71,
       "width": 24,
       "height": 24,
-      "texture_width": 128,
-      "texture_height": 256
+      "texture_width": 24,
+      "texture_height": 24
     },
     {
       "type": "patchouli:image",

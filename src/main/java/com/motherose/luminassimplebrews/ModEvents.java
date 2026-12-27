@@ -5,6 +5,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.Container;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -33,6 +34,7 @@ import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.items.ItemHandlerHelper;
 import net.minecraftforge.registries.ForgeRegistries;
 
 @Mod.EventBusSubscriber(modid = LuminasSimpleBrews.modID)
@@ -175,6 +177,7 @@ public class ModEvents {
     @SubscribeEvent
     public static void onBrewing(PotionBrewEvent.Pre event) {
         ItemStack ingredient = event.getItem(3);   // slot 3 is the top ingredient slot
+        ItemStack[] normalResults = new ItemStack[3];   // one spot for each of the 3 bottles
         boolean brewedOneOfMine = false;
 
         for (int slot = 0; slot < 3; slot++) {     // slots 0-2 are the three bottles
@@ -186,18 +189,60 @@ public class ModEvents {
                 event.setItem(slot, myResult);
                 brewedOneOfMine = true;
             } else {
-                // not one of mine, so brew it the normal way
-                ItemStack normalResult = BrewingRecipeRegistry.getOutput(bottle, ingredient);
-                if (!normalResult.isEmpty()) event.setItem(slot, normalResult);
+                // not one of mine: remember what it would normally become
+                normalResults[slot] = BrewingRecipeRegistry.getOutput(bottle, ingredient);
             }
         }
 
         if (brewedOneOfMine) {
+            // i'm handling this brew, so brew the other bottles the normal way too ~
+            for (int slot = 0; slot < 3; slot++) {
+                if (normalResults[slot] != null && !normalResults[slot].isEmpty()) {
+                    event.setItem(slot, normalResults[slot]);
+                }
+            }
+
             // use up one ingredient (if it leaves something behind, like a bottle, that stays in the slot)
             ItemStack leftover = ingredient.hasCraftingRemainingItem() ? ingredient.getCraftingRemainingItem() : ItemStack.EMPTY;
             ingredient.shrink(1);
             if (ingredient.isEmpty()) event.setItem(3, leftover);
             event.setCanceled(true);                // tell Minecraft: done, skip your normal search
+        }
+    }
+
+    // stone mortar and pestle gives extra things
+    @SubscribeEvent
+    public static void onCrafted(PlayerEvent.ItemCraftedEvent event) {
+        Player player = event.getEntity();
+        if (player.level().isClientSide)
+            return;
+        ItemStack result = event.getCrafting();
+        if (!(result.is(ModItems.faerieDustPowder.get()) || result.is(ModItems.bloomDust.get()) || result.is(ModItems.goldPowder.get())))
+            return;
+
+        Container grid = event.getInventory();
+        boolean usedStoneMortar = false;
+        ItemStack ingredient = ItemStack.EMPTY;
+
+        for (int slot = 0; slot < grid.getContainerSize(); slot++) {
+            ItemStack stack = grid.getItem(slot);
+            if (stack.is(ModItems.stoneMortarAndPestle.get())) {
+                usedStoneMortar = true;
+            } else if (!stack.isEmpty()) {
+                ingredient = stack;
+            }
+        }
+        if (!usedStoneMortar) {
+            return;
+        }
+
+        // give the player extra
+        int extra = 1 + player.getRandom().nextInt(2);
+        ItemHandlerHelper.giveItemToPlayer(player, new ItemStack(result.getItem(), extra));
+
+        // percentage chance to get an ingredient back
+        if (player.getRandom().nextFloat() < 0.25) {
+            ItemHandlerHelper.giveItemToPlayer(player, ingredient.copyWithCount(2));
         }
     }
 }

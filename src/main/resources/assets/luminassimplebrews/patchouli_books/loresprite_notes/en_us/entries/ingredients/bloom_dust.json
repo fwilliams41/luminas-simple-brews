@@ -8,7 +8,7 @@
       "type": "luminassimplebrews:titled_spotlight",
       "title": "Bloom Dust",
       "item": "luminassimplebrews:bloom_dust",
-      "text": "$(item)Bloom Dust$() is the finer, more potent form of a $(item)Nature's Bloom Orb$(). While out in the meadows, I saw little green creatures with flowers atop their heads stomping down on what looked to be a green puddle! After further inspection and collecting data samples, I found it was the finer elements of a $(item)Nature's Bloom Orb$(), but this time it dried in the sun, and all that was left was dust!"
+      "text": "$(item)Bloom Dust$() is the finer, more potent form of a $(item)Nature's Bloom Orb$(). While out in the meadows, I saw little green creatures with flowers atop their heads stomping down on what looked to be a green puddle! After further inspection, I found it was the finer elements of a $(item)Nature's Bloom Orb$(), but this time it dried in the sun, and all that was left was dust!"
     },
     {
       "type": "luminassimplebrews:titled_crafting",

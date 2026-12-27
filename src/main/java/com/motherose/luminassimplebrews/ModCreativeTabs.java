@@ -16,7 +16,7 @@ public class ModCreativeTabs {
     public static final RegistryObject<CreativeModeTab> brewsTab = creativeTabs.register("brews_tab",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.luminassimplebrews"))
-                    .icon(() -> ModItems.lilybellTonic.drinkStack())
+                    .icon(() -> ModItems.radiantFaerieDust.drinkStack())
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.dewdrop.get());
                         output.accept(ModItems.naturesBloomOrb.get());

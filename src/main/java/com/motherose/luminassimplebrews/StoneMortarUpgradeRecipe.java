@@ -1,42 +1,25 @@
 package com.motherose.luminassimplebrews;
 
+import com.google.gson.JsonObject;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.RegistryAccess;
+import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.inventory.CraftingContainer;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.CraftingBookCategory;
-import net.minecraft.world.item.crafting.CustomRecipe;
 import net.minecraft.world.item.crafting.RecipeSerializer;
-import net.minecraft.world.level.Level;
+import net.minecraft.world.item.crafting.ShapedRecipe;
 
 /*
-Stone Mortar & Pestle: wooden Mortar & Pestle in the middle, cobblestone surrounding it,
+Stone Mortar & Pestle: wooden Mortar & Pestle in the middle, stone surrounding it,
 the wooden one gets used up instead of staying behind.
 */
 
-public class StoneMortarUpgradeRecipe extends CustomRecipe {
+public class StoneMortarUpgradeRecipe extends ShapedRecipe {
 
-    public StoneMortarUpgradeRecipe(ResourceLocation id, CraftingBookCategory category) {
-        super(id, category);
-    }
-
-    @Override
-    public boolean matches(CraftingContainer grid, Level level) {
-        if (grid.getWidth() != 3 || grid.getHeight() != 3) return false;
-        if (!grid.getItem(4).is(ModItems.mortarAndPestle.get())) return false;
-
-        for (int slot = 0; slot < 9; slot++) {
-            if (slot == 4) continue;
-            if (!grid.getItem(slot).is(Items.COBBLESTONE)) return false;
-        }
-        return true;
-    }
-
-    @Override
-    public ItemStack assemble(CraftingContainer grid, RegistryAccess access) {
-        return new ItemStack(ModItems.stoneMortarAndPestle.get());
+    public StoneMortarUpgradeRecipe(ShapedRecipe recipe) {
+        super(recipe.getId(), recipe.getGroup(), recipe.category(), recipe.getWidth(), recipe.getHeight(),
+                recipe.getIngredients(), recipe.getResultItem(RegistryAccess.EMPTY));
     }
 
     @Override
@@ -45,13 +28,24 @@ public class StoneMortarUpgradeRecipe extends CustomRecipe {
     }
 
     @Override
-    public boolean canCraftInDimensions(int width, int height) {
-        return width >= 3 && height >= 3;
-    }
-
-    @Override
     public RecipeSerializer<?> getSerializer() {
         return ModRecipes.stoneMortarUpgrade.get();
     }
-}
+    // reads the recipe file like a normal shaped recipe, then wraps it in my recipe
+    public static class Serializer implements RecipeSerializer<StoneMortarUpgradeRecipe> {
+        @Override
+        public StoneMortarUpgradeRecipe fromJson(ResourceLocation id, JsonObject json) {
+            return new StoneMortarUpgradeRecipe(RecipeSerializer.SHAPED_RECIPE.fromJson(id, json));
+        }
 
+        @Override
+        public StoneMortarUpgradeRecipe fromNetwork(ResourceLocation id, FriendlyByteBuf buffer) {
+            return new StoneMortarUpgradeRecipe(RecipeSerializer.SHAPED_RECIPE.fromNetwork(id, buffer));
+        }
+
+        @Override
+        public void toNetwork(FriendlyByteBuf buffer, StoneMortarUpgradeRecipe recipe) {
+            RecipeSerializer.SHAPED_RECIPE.toNetwork(buffer, recipe);
+        }
+    }
+}

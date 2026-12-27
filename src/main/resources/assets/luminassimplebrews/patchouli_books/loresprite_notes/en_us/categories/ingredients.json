@@ -1,6 +1,6 @@
 {
   "name": "Ingredients",
-  "description": "The special ingredients used in faerie brewing, and how to make each one.",
+  "description": "$(thing)Faerie brewing$() starts with the nature around you! While you're out on your adventures, keep a sharp eye out for ingredients for your potions ~!",
   "icon": "luminassimplebrews:textures/gui/ingredients.png",
   "sortnum": 2
 }

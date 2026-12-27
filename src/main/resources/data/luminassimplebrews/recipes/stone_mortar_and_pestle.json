@@ -1,4 +1,16 @@
 {
   "type": "luminassimplebrews:stone_mortar_upgrade",
-  "category": "misc"
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": { "item": "minecraft:stone" },
+    "B": { "item": "luminassimplebrews:mortar_and_pestle" }
+  },
+  "result": {
+    "item": "luminassimplebrews:stone_mortar_and_pestle",
+    "count": 1
+  }
 }

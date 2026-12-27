@@ -8,7 +8,7 @@
       "type": "luminassimplebrews:titled_spotlight",
       "title": "Faerie Dust Powder",
       "item": "luminassimplebrews:faerie_dust_powder",
-      "text": "$(item)Faerie Dust Powder$() is the finer, more potent form of a $(item)Dust Keeper's Orb$(). I discovered this while organizing my things and one of the orbs tumbled to the ground. The shattered orb left a powdery material on my hands and anything I touched began to hover and float! After multiple trials of seeing what the potent material can do, I created the first potion variant! ~"
+      "text": "$(item)Faerie Dust Powder$() is the finer, more potent form of a $(item)Dust Keeper's Orb$(). I discovered this while organizing my things and one of the orbs tumbled to the ground, shattering into tiny pieces and leaving behind a powdery material. The powder was all over my hands and anything I touched began to hover and float!"
     },
     {
       "type": "luminassimplebrews:titled_crafting",

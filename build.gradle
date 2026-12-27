@@ -152,6 +152,9 @@ dependencies {
     // Loads ./libs/VanillaBackport-forge-1.20.1-1.2.2.jar (the group "local" is ignored by flatDir).
     runtimeOnly fg.deobf("local:VanillaBackport-forge-1.20.1:1.2.2")
     // Platform is BlackGear's library mod that Vanilla Backport needs (./libs/Platform-forge-1.20.1-1.4.2.jar)
+    // Better Advancements in the test game (runClient), to test my pink advancement boxes with it
+    // Loads ./libs/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar
+    runtimeOnly fg.deobf("local:BetterAdvancements-Forge-1.20.1:0.6.0.73")
     runtimeOnly fg.deobf("local:Platform-forge-1.20.1:1.4.2")
 
     // Example mod dependency with JEI - using fg.deobf() ensures the dependency is remapped to your development mappings
@@ -164,6 +167,9 @@ dependencies {
     // This maps to ./libs/coolmod-${mc_version}-${coolmod_version}.jar
     // The group id is ignored when searching -- in this case, it is "blank"
     // implementation fg.deobf("blank:coolmod-${mc_version}:${coolmod_version}")
+
+    // EMI in the test game (runClient), to check my recipes show up
+    runtimeOnly fg.deobf("local:emi:1.1.24+1.20.1+forge")
 
     // For more info:
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html

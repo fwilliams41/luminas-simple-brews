@@ -23,7 +23,7 @@ public class ModRecipes {
     public static final RegistryObject<RecipeSerializer<DustKeeperOrbRecipe>> dustKeeperOrb = serializers.register("dust_keeper_orb",
             () -> new SimpleCraftingRecipeSerializer<>(DustKeeperOrbRecipe::new));
 
-    // recipe file: {"type": "luminassimplebrews:stone_mortar_upgrade"}
+    // recipe file: a normal shaped recipe with "type": "luminassimplebrews:stone_mortar_upgrade"
     public static final RegistryObject<RecipeSerializer<StoneMortarUpgradeRecipe>> stoneMortarUpgrade =
-            serializers.register("stone_mortar_upgrade", () -> new SimpleCraftingRecipeSerializer<>(StoneMortarUpgradeRecipe::new));
+            serializers.register("stone_mortar_upgrade", StoneMortarUpgradeRecipe.Serializer::new);
 }

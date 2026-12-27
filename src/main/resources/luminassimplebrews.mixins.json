@@ -4,7 +4,7 @@
   "package": "com.motherose.luminassimplebrews.mixin",
   "compatibilityLevel": "JAVA_17",
   "refmap": "luminassimplebrews.refmap.json",
-  "mixins": ["ItemMixin", "BrewingStandBlockEntityMixin", "BrewingStandFuelSlotMixin"],
-  "client": ["HumanoidModelMixin", "AdvancementWidgetMixin"],
+  "mixins": ["ItemMixin", "BrewingStandBlockEntityMixin", "BrewingStandFuelSlotMixin", "BrewingRecipeRegistryMixin"],
+  "client": ["HumanoidModelMixin", "AdvancementWidgetMixin", "BetterAdvancementWidgetMixin"],
   "injectors": { "defaultRequire": 1 }
 }

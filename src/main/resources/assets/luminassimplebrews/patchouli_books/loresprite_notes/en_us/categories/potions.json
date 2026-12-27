@@ -1,6 +1,6 @@
 {
   "name": "Potions",
-  "description": "Every potion starts with $(dew)Moonlit Dew$(), a magical water source gifted from the faeries after a full or new moon offering.$(br2)Each potion offers different magical effects and require different materials throughout the brewing process.$(br2)I have written down as much as I could remember to help other faes in need on their adventures ~",
+  "description": "Every potion starts with $(dew)Moonlit Dew$(), a magical water source gifted by the faeries after a full or new moon offering.$(br2)Each potion offers different magical effects and requires different materials throughout the brewing process.$(br2)I have written down as much as I could remember to help other faes in need on their adventures.",
   "icon": "luminassimplebrews:lilybell_tonic_potion{Potion:\"luminassimplebrews:lilybell_tonic\"}",
   "sortnum": 3
 }
